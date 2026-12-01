@@ -175,7 +175,7 @@ class Page:
         shape.line.fill.background()
         self.record(shape, "arrow", f"#{BLUE}")
 
-def render(pptx, pdf, png_dir, rows, audit_path):
+def render(pptx, pdf, png_dir, rows, audit_path, *, check_rendered_tables=False):
     import win32com.client
 
     png_dir.mkdir(exist_ok=True)
@@ -183,6 +183,7 @@ def render(pptx, pdf, png_dir, rows, audit_path):
     deck = app.Presentations.Open(str(pptx), -1, 0, 0)
     geometry = {(r[0], r[1]): r for r in rows}
     overflows = []
+    table_size_checks = 0
     checks = 0
 
     def check(frame, bounds, sid, name):
@@ -206,6 +207,12 @@ def render(pptx, pdf, png_dir, rows, audit_path):
             for shape in slide.Shapes:
                 row = geometry.get((sid, shape.Name))
                 if shape.HasTable:
+                    if check_rendered_tables:
+                        assert row is not None, shape.Name
+                        table_size_checks += 1
+                        actual = (shape.Left, shape.Top, shape.Width, shape.Height)
+                        if any(abs(got - planned) > 0.5 for got, planned in zip(actual, row[3:7])):
+                            overflows.append(f"{sid}/{shape.Name}: PowerPoint changed table bounds {row[3:7]} to {actual}")
                     table = shape.Table
                     for ri in range(1, table.Rows.Count + 1):
                         height = table.Rows(ri).Height
@@ -218,7 +225,8 @@ def render(pptx, pdf, png_dir, rows, audit_path):
                     check(shape.TextFrame2, (shape.Left, shape.Top, shape.Width, shape.Height),
                           sid, shape.Name)
         audit_path.write_text(json.dumps({"renderer": f"PowerPoint {app.Version}",
-                                          "text_regions": checks, "overflow": overflows},
+                                          "text_regions": checks, "table_size_checks": table_size_checks,
+                                          "overflow": overflows},
                                          ensure_ascii=False, indent=2), encoding="utf-8")
     finally:
         deck.Close()

@@ -2,7 +2,7 @@
 import argparse
 import csv
 
-import math
+from engineering import NOMINAL, POINTS, max_pair, project_xy
 import re
 
 from pathlib import Path
@@ -156,13 +156,14 @@ def scatter(p,x,y,w,h):
     connect(p,x+13,y+8,x+13,y+h-16,"plot-overlay")
     p.label("X",x+w-14,y+h-36,14,18,13)
     p.label("Y",x,y-9,15,20,13)
-    points=((.34,.31),(.43,.45),(.5,.49),(.48,.42),(.61,.62),(.53,.60),
-            (.66,.56),(.44,.55),(.57,.48),(.63,.45))
-    rendered=[(x+13+u*(w-42),y+h-16-v*(h-26)) for u,v in points]
-    i,j=max(((i,j) for j in range(10) for i in range(j)),key=lambda pair:math.dist(rendered[pair[0]],rendered[pair[1]]))
+    origin=(x+13,y+h-16)
+    scale=min((w-42)/.75,(h-26)/.75)
+    i,j,_=max_pair(POINTS)
+    rendered=[project_xy(point,origin,scale) for point in POINTS]
     connect(p,*rendered[i],*rendered[j],"plot-overlay","B36529")
     for left,top in rendered: p.block(left-2.5,top-2.5,5,5,BLUE,"plot-marker")
-    p.label("×",x+26,y+h-43,16,20,16)
+    nx,ny=project_xy(NOMINAL,origin,scale)
+    p.label("×",nx-6,ny-10,16,20,16)
     caption(p,"× 名义位置   ■ 重装点位   橙线 最大两两距离（示意）",x,y+h+2,w+45,20)
 
 

@@ -1,6 +1,6 @@
 # 2.2 执行状态
 
-状态 **DESIGN_SAMPLE_REVIEW_REQUIRED**，V3 设计样板待双审。本轮授权范围为技能审计、参考实测与代表页试排。当前工作分支为 `codex/section-2-2-skeleton`，当前 main 基线 `ac07d7435e82ec2242539c4e6a35614eae107b25`。审核以 Draft PR 当前 head 的完整 SHA 为准。
+状态 **REVIEW_A_REQUIRED**，24 页完整框架待内容与版式双审。本轮授权范围为样板必修项、24 页全量重排与本地渲染验收。当前工作分支为 `codex/section-2-2-skeleton`，当前 main 基线 `ac07d7435e82ec2242539c4e6a35614eae107b25`。审核以 Draft PR 当前 head 的完整 SHA 为准。
 
 ## 输入与版本
 
@@ -33,7 +33,7 @@ python chapter02/section-2-2/build/verify_skeleton.py --template '../模板2(1).
 
 请 ChatGPT 查看故事板和本地 PDF/PNG，逐页核查教学逻辑、措辞和视觉层次。请用户确认 23 页节奏、两案例、装夹假设、层级示例以及视觉方向。两项审核须记录日期、审核者、意见、PASS/REVISE 与同一 exact head SHA，再决定是否推进。未完成双审前暂停。
 
-## V3 样板复审
+## V3 样板复审（历史）
 
 - 主分支任务书提交 `ac07d7435e82ec2242539c4e6a35614eae107b25` 已并入 PR #2 的工作分支。V2 设计审阅基线为 `1713b51c8b86df5990e474612edcb1f797a234aa`。
 - 查阅 5 个开源仓库，登记固定提交、许可、执行边界和安装结果。原先进制造最终版实际打开并渲染 9 张代表页。项目技能在 `.agents/skills/inno-teaching-slides/`。
@@ -48,3 +48,20 @@ $env:PYTHONUTF8 = '1'
 python chapter02/section-2-2/build/build_design_samples.py --template '../模板2(1).pptx' --baseline-png output_local/section-2-2/v2/png --out output_local/section-2-2/v3 --manifest chapter02/section-2-2/layout_manifest_v3.csv
 python chapter02/section-2-2/build/verify_design_samples.py --out output_local/section-2-2/v3 --manifest chapter02/section-2-2/layout_manifest_v3.csv
 ```
+
+## 24 页框架复审
+
+- 以 1f09452186cce321ab39e80ea3cf366477c0794e 为本轮基线，完整读取 [ChatGPT 审核](https://github.com/chenyifan030206-png/inno-ppt/pull/2#issuecomment-7314247133)。用户明确采用 P04 A、P07 B、P12 A、P13 A、P18 A、P20 B，并批准分页。此前是样板方向意见，本次整套仍待双审。
+- 物理 P20 为 S22-020 必须项，P21 为新增稳定 ID S22-024 改善项。其他稳定 ID 保留，原 P21–23 顺延一位。复用 inno-teaching-slides 与先进制造技术最终版实测资料。
+- 本地新输出放在 output_local/section-2-2/review-24/。V2 与 V3 样板仍在原位置。仓库中的 slide_map.csv、layout_manifest.csv 和 storyboard.md 指向本版，历史版本由对应 Git 提交检索。
+- P13 从数据坐标计算距离后等尺度映射。P18 的四个路径结果有单元测试。PowerPoint 实际表格坐标一并复验，细节见 qa_review_24.md。11 个媒体仍为占位。
+- 审核以本 Draft PR 当前 exact head 为准。请核对内容、真实预览及放映可读性，正式媒体整合须经双审和用户明确批准。
+
+在仓库根目录执行。
+
+~~~powershell
+$env:PYTHONUTF8 = '1'
+python -m unittest discover -s chapter02/section-2-2/build -p test_engineering.py -v
+python chapter02/section-2-2/build/build_review_deck.py --template '../模板2(1).pptx' --out output_local/section-2-2/review-24 --manifest chapter02/section-2-2/layout_manifest.csv --write-planning
+python chapter02/section-2-2/build/verify_review_deck.py --template '../模板2(1).pptx' --out output_local/section-2-2/review-24 --manifest chapter02/section-2-2/layout_manifest.csv
+~~~
