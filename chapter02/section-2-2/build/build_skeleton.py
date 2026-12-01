@@ -20,12 +20,6 @@ FONT = "Microsoft YaHei"
 BLUE, NAVY, GOLD = "1B55DA", "0E2841", "FFDFAB"
 PALE, WHITE, MUTED, RULE = "EEF3FA", "FFFFFF", "495D74", "8097B4"
 BODY_TOP, BODY_BOTTOM = 76, 460
-LINKS = {
-    "N4": "https://www.nasa.gov/reference/4-0-system-design-processes/",
-    "N5": "https://www.nasa.gov/reference/5-0-product-realization/",
-    "ISO": "https://www.iso.org/standard/12100",
-    "M": "https://www.agilebusiness.org/resource/what-is-moscow-prioritization/",
-}
 FIELDS = (
     "slide_id", "element_id", "role", "x", "y", "w", "h", "unit",
     "style", "asset_id", "notes",
@@ -45,6 +39,8 @@ def format_text(frame, text, size, alignment, color, bold=False, margin=0):
     frame.margin_top = frame.margin_bottom = Pt(0)
     paragraph = frame.paragraphs[0]
     paragraph.alignment = alignment
+    paragraph._p.get_or_add_pPr().set("eaLnBrk", "1")
+    paragraph._p.get_or_add_pPr().set("hangingPunct", "0")
     paragraph.line_spacing = 1.5 if alignment == PP_ALIGN.JUSTIFY else 1.0
     paragraph.space_before = paragraph.space_after = Pt(0)
     run = paragraph.add_run()
@@ -54,6 +50,7 @@ def format_text(frame, text, size, alignment, color, bold=False, margin=0):
     run.font.bold = bold
     run.font.color.rgb = rgb(color)
     props = run._r.get_or_add_rPr()
+    props.set("lang", "zh-CN")
     east_asian = OxmlElement("a:ea")
     east_asian.set("typeface", FONT)
     props.append(east_asian)
@@ -158,7 +155,7 @@ class Page:
             style += " just 1.5"
         if fill:
             style += f" / #{fill}"
-        self.record(shape, role, style, asset, notes)
+        return self.record(shape, role, style, asset, notes)
 
     def block(self, x, y, w, h, color, role):
         shape = self.slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, *map(Pt, (x, y, w, h)))
@@ -166,14 +163,6 @@ class Page:
         shape.fill.fore_color.rgb = rgb(color)
         shape.line.fill.background()
         self.record(shape, role, f"#{color}")
-
-    def asset(self, x, y, w, h, ratio):
-        aid, subject, use = self.spec["asset"]
-        self.box(f"{subject}\n{aid}   {ratio}", x, y, w, h, "asset", 16, PALE, MUTED,
-                 asset=aid, notes=f"{ratio}；{use}；来源和授权待后续审核")
-
-    def note(self, text):
-        self.box(text, 68, 390, 824, 61, size=18)
 
     def label(self, text, x, y, w, h, size=21, fill=None):
         self.box(text, x, y, w, h, "label", size, fill, BLUE, True)
@@ -185,114 +174,6 @@ class Page:
         shape.fill.fore_color.rgb = rgb(BLUE)
         shape.line.fill.background()
         self.record(shape, "arrow", f"#{BLUE}")
-
-    def hero(self, copy):
-        self.label(copy[0], 68, 144, 376, 114, 29)
-        self.box(copy[1], 68, 266, 376, 72, size=20)
-        self.asset(490, 110, 402, 301.5, "4:3")
-
-    def scene(self, copy):
-        self.asset(68, 110, 400, 300, "4:3")
-        y = 108
-        for text in copy:
-            self.box(text, 510, y, 382, 97, size=20)
-            y += 101
-
-    def flow(self, copy):
-        *items, note = copy
-        count = len(items) // 2
-        gap = 34
-        width = (824 - gap * (count - 1)) / count
-        for i in range(count):
-            x = 68 + i * (width + gap)
-            self.label(items[2 * i], x, 151, width, 53, 20, PALE)
-            self.box(items[2 * i + 1], x + 7, 216, width - 8, 131, size=18)
-            if i < count - 1:
-                self.arrow(x + width + 3, 155)
-        self.note(note)
-
-    def split(self, copy):
-        for x, title, body in zip((68, 505), copy[::2], copy[1::2]):
-            self.label(title, x, 119, 387, 50, 22, PALE)
-            self.box(body, x + 8, 188, 371, 147, size=21)
-        self.note(copy[4])
-
-    def table(self, copy):
-        values, note = copy
-        nrows, ncols = len(values), len(values[0])
-        widths = {
-            "S22-005": (207, 222, 395),
-            "S22-010": (155, 244, 139, 286),
-            "S22-014": (112, 356, 356),
-            "S22-018": (214, 132, 478),
-            "S22-020": (205, 234, 88, 180, 117),
-        }[self.spec["id"]]
-        shape = self.slide.shapes.add_table(nrows, ncols, Pt(68), Pt(106), Pt(824), Pt(54 * nrows))
-        table = shape.table
-        table.first_row = table.horz_banding = False
-        for col, width in zip(table.columns, widths):
-            col.width = Pt(width)
-        for row in range(nrows):
-            table.rows[row].height = Pt(54)
-            for col, value in enumerate(values[row]):
-                cell = table.cell(row, col)
-                cell.fill.solid()
-                cell.fill.fore_color.rgb = rgb(NAVY if row == 0 else WHITE if row % 2 else PALE)
-                is_label = row == 0 or col == 0 or (ncols == 5 and col in (2, 4))
-                align = PP_ALIGN.LEFT if is_label else PP_ALIGN.JUSTIFY
-                format_text(cell.text_frame, value, 17 if row == 0 else 18, align,
-                            WHITE if row == 0 else NAVY, row == 0, 12)
-                cell.margin_left = cell.margin_right = Pt(12)
-                cell.margin_top = cell.margin_bottom = Pt(0)
-                cell.vertical_anchor = MSO_ANCHOR.MIDDLE
-                cell.text_frame.paragraphs[0].line_spacing = 1.5
-        self.record(shape, "table", f"{FONT} 17/18 pt，说明单元格 just 1.5",
-                    notes="各列宽 pt " + "/".join(map(str, widths)))
-        self.note(note)
-
-    def layers(self, copy):
-        for index, (title, body) in enumerate(zip(copy[::2], copy[1::2])):
-            y = 111 + 108 * index
-            self.label(title, 68, y, 212, 70, 22, GOLD if index == 0 else PALE)
-            self.box(body, 308, y, 560, 70, size=22)
-
-    def tree(self, copy):
-        self.label(copy[0], 280, 107, 400, 65, 22, PALE)
-        self.block(479, 172, 2, 38, RULE, "tree-connector")
-        self.block(265, 210, 430, 2, RULE, "tree-connector")
-        for x, title, child in zip((68, 498), copy[1::2], copy[2::2]):
-            self.block(x + 197, 212, 2, 22, RULE, "tree-connector")
-            self.label(title, x, 234, 394, 55, 21, PALE)
-            actions = child.split("　　")
-            step = 394 / len(actions)
-            first_center = x + step / 2
-            self.block(x + 196, 289, 2, 23, RULE, "tree-connector")
-            self.block(first_center, 312, step * (len(actions) - 1), 2, RULE,
-                       "tree-connector")
-            for i, action in enumerate(actions):
-                center = first_center + i * step
-                self.block(center - 1, 314, 2, 24, RULE, "tree-connector")
-                self.box(action, x + i * step + 7, 338, step - 14, 51, "label", 19, PALE)
-
-    def grid(self, copy):
-        for i, (title, body) in enumerate(zip(copy[:-1:2], copy[1:-1:2])):
-            x, y = 68 + (i % 3) * 282, 119 + (i // 3) * 126
-            self.label(title, x, y, 248, 42, 21, PALE)
-            self.box(body, x + 6, y + 46, 236, 54, size=19)
-        self.note(copy[-1])
-
-    def timing(self, copy):
-        self.label(copy[0], 68, 105, 231, 46, 17)
-        self.arrow(305, 106, 37)
-        self.label(copy[1], 354, 105, 232, 46, 17)
-        self.block(68, 159, 492, 2, RULE, "time-axis")
-        for index, (label, value, color) in enumerate(zip(copy[2:4], (180, 120), (RULE, BLUE))):
-            y = 202 + 78 * index
-            self.label(label, 68, y, 248, 34, 18)
-            self.block(68, y + 36, 420 * value / 180, 18, color, "comparison-bar")
-        self.asset(590, 144, 302, 169.875, "16:9")
-        self.note(copy[4])
-
 
 def render(pptx, pdf, png_dir, rows, audit_path):
     import win32com.client
@@ -378,9 +259,10 @@ def main():
     args = parser.parse_args()
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
-    specs = json.loads((HERE / "slides.json").read_text(encoding="utf-8"))
-    if len(specs) != 22 or len({s["id"] for s in specs}) != 22:
-        raise ValueError("Expected 22 uniquely identified storyboard slides.")
+    from layout_v2 import draw, load_specs, planning, source_links
+
+    specs = load_specs()
+    links_by_id = source_links()
     deck = Presentation(args.template)
     if (deck.slide_width, deck.slide_height) != (12192000, 6858000):
         raise ValueError("Unexpected template dimensions")
@@ -392,13 +274,14 @@ def main():
     for index, spec in enumerate(specs, start=1):
         slide = copy_body_slide(deck, source)
         page = Page(slide, spec, rows)
-        page.header("2.2" if index == 1 else "2.2.1" if index <= 6 else
-                    "2.2.2" if index <= 14 else "2.2.3")
-        getattr(page, spec["kind"])(spec["copy"])
-        links = "\n".join(LINKS[key] for key in spec["source"].split(",") if key in LINKS)
-        notes = f"{spec['id']}\n{spec['question']}\n{spec['transition']}\n来源 {spec['source']}\n{links}"
+        page.header(spec["section"])
+        draw(page, spec)
+        links = "\n".join(url for key in spec["source"].split() for url in links_by_id.get(key, []))
+        notes = f"{spec['id']}\n来源 {spec['source']}\n{links}"
         if spec["id"] == "S22-016":
-            notes += "\n完整 MoSCoW 的第四类为本次不做。大纲课堂展示前三类。"
+            notes += "\nMoSCoW 还含第四类：本次不做。"
+        if spec["id"] == "S22-020":
+            notes += "\n" + spec["fields"]["来源字典"] + "\nE6 为维护便利（案例假设）。"
         slide.notes_slide.notes_text_frame.text = notes
     for _ in range(original_count):
         slide_id = deck.slides._sldIdLst[0]
@@ -406,14 +289,15 @@ def main():
         deck.slides._sldIdLst.remove(slide_id)
     normalize_theme(deck)
     verify_geometry(rows)
-    pptx = out / "skeleton.pptx"
+    pptx = out / "section-2-2-v2.pptx"
     deck.save(pptx)
     with args.manifest.open("w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file)
         writer.writerow(FIELDS)
         writer.writerows(rows)
     png_dir = out / "png"
-    render(pptx, out / "skeleton.pdf", png_dir, rows, out / "powerpoint_audit.json")
+    render(pptx, out / "section-2-2-v2.pdf", png_dir, rows, out / "powerpoint_audit.json")
+    planning(specs)
     contact_sheet(sorted(png_dir / f"{i:02d}_{s['id']}.png" for i, s in enumerate(specs, 1)),
                   out / "contact_sheet.png")
 
