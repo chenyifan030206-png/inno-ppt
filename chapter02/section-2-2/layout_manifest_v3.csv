@@ -1,0 +1,339 @@
+slide_id,element_id,role,x,y,w,h,unit,style,asset_id,notes
+S22-004-A,S22-004-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-004-A,S22-004-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-004-A,S22-004-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-004-A,S22-004-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-004-A,S22-004-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-004-A,S22-004-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-004-A,S22-004-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-004-A,S22-004-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-004-A,S22-004-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-004-A,S22-004-A-10,body,68.0,77.0,824.0,45.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-11,rule,68.0,132.0,824.0,1.0,pt,#1B55DA,,
+S22-004-A,S22-004-A-12,label,68.0,137.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-A,S22-004-A-13,label,102.0,137.0,127.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-A,S22-004-A-14,body,232.0,137.0,385.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-15,body,633.0,137.0,259.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-16,rule,68.0,178.0,824.0,1.0,pt,#D8E2F0,,
+S22-004-A,S22-004-A-17,label,68.0,183.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-A,S22-004-A-18,label,102.0,183.0,127.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-A,S22-004-A-19,body,232.0,183.0,385.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-20,body,633.0,183.0,259.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-21,rule,68.0,224.0,824.0,1.0,pt,#D8E2F0,,
+S22-004-A,S22-004-A-22,label,68.0,229.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-A,S22-004-A-23,label,102.0,229.0,127.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-A,S22-004-A-24,body,232.0,229.0,385.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-25,body,633.0,229.0,259.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-26,rule,68.0,270.0,824.0,1.0,pt,#D8E2F0,,
+S22-004-A,S22-004-A-27,label,68.0,275.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-A,S22-004-A-28,label,102.0,275.0,127.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-A,S22-004-A-29,body,232.0,275.0,385.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-30,body,633.0,275.0,259.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-31,rule,68.0,316.0,824.0,1.0,pt,#D8E2F0,,
+S22-004-A,S22-004-A-32,label,68.0,321.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-A,S22-004-A-33,label,102.0,321.0,127.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-A,S22-004-A-34,body,232.0,321.0,385.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-35,body,633.0,321.0,259.0,38.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-A,S22-004-A-36,rule,68.0,362.0,824.0,1.0,pt,#D8E2F0,,
+S22-004-A,S22-004-A-37,body,68.0,384.0,824.0,65.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5 / #EEF3FA,,
+S22-004-B,S22-004-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-004-B,S22-004-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-004-B,S22-004-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-004-B,S22-004-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-004-B,S22-004-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-004-B,S22-004-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-004-B,S22-004-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-004-B,S22-004-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-004-B,S22-004-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-004-B,S22-004-B-10,body,68.0,79.0,256.0,111.0,pt,Microsoft YaHei 20 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-11,rule,68.0,211.0,256.0,1.0,pt,#1B55DA,,
+S22-004-B,S22-004-B-12,label,68.0,223.0,256.0,33.0,pt,Microsoft YaHei 21 pt #1B55DA,,
+S22-004-B,S22-004-B-13,body,68.0,258.0,256.0,190.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-14,label,350.0,80.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-B,S22-004-B-15,label,384.0,80.0,131.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-B,S22-004-B-16,body,520.0,80.0,372.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-17,body,384.0,113.0,508.0,32.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-18,rule,350.0,150.0,542.0,1.0,pt,#D8E2F0,,
+S22-004-B,S22-004-B-19,label,350.0,155.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-B,S22-004-B-20,label,384.0,155.0,131.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-B,S22-004-B-21,body,520.0,155.0,372.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-22,body,384.0,188.0,508.0,32.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-23,rule,350.0,225.0,542.0,1.0,pt,#D8E2F0,,
+S22-004-B,S22-004-B-24,label,350.0,230.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-B,S22-004-B-25,label,384.0,230.0,131.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-B,S22-004-B-26,body,520.0,230.0,372.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-27,body,384.0,263.0,508.0,32.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-28,rule,350.0,300.0,542.0,1.0,pt,#D8E2F0,,
+S22-004-B,S22-004-B-29,label,350.0,305.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-B,S22-004-B-30,label,384.0,305.0,131.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-B,S22-004-B-31,body,520.0,305.0,372.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-32,body,384.0,338.0,508.0,32.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-33,rule,350.0,375.0,542.0,1.0,pt,#D8E2F0,,
+S22-004-B,S22-004-B-34,label,350.0,380.0,30.0,33.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-004-B,S22-004-B-35,label,384.0,380.0,131.0,33.0,pt,Microsoft YaHei 19 pt #0E2841,,
+S22-004-B,S22-004-B-36,body,520.0,380.0,372.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-37,body,384.0,413.0,508.0,32.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-004-B,S22-004-B-38,rule,350.0,450.0,542.0,1.0,pt,#D8E2F0,,
+S22-007-A,S22-007-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-007-A,S22-007-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-007-A,S22-007-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-007-A,S22-007-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-007-A,S22-007-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-007-A,S22-007-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-007-A,S22-007-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-007-A,S22-007-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-007-A,S22-007-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-007-A,S22-007-A-10,label,68.0,76.0,268.0,27.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-A,S22-007-A-11,body,68.0,104.0,268.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-A,S22-007-A-12,label,346.0,76.0,268.0,27.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-A,S22-007-A-13,body,346.0,104.0,268.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-A,S22-007-A-14,label,624.0,76.0,268.0,27.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-A,S22-007-A-15,body,624.0,104.0,268.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-A,S22-007-A-16,asset,186.0,198.0,588.0,196.0,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,AI-S22-007-01,3:1；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-007-A,S22-007-A-17,body,68.0,395.0,824.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-A,S22-007-A-18,body,68.0,427.0,824.0,31.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-007-B,S22-007-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-007-B,S22-007-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-007-B,S22-007-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-007-B,S22-007-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-007-B,S22-007-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-007-B,S22-007-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-007-B,S22-007-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-007-B,S22-007-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-007-B,S22-007-B-10,asset,68.0,76.0,600.0,200.0,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,AI-S22-007-01,3:1；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-007-B,S22-007-B-11,label,687.0,92.0,205.0,66.0,pt,Microsoft YaHei 21 pt #1B55DA,,
+S22-007-B,S22-007-B-12,body,687.0,161.0,205.0,90.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-13,rule,68.0,278.0,264.0,1.0,pt,#1B55DA,,
+S22-007-B,S22-007-B-14,label,68.0,282.0,264.0,26.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-B,S22-007-B-15,body,68.0,309.0,264.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-16,rule,346.0,278.0,264.0,1.0,pt,#1B55DA,,
+S22-007-B,S22-007-B-17,label,346.0,282.0,264.0,26.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-B,S22-007-B-18,body,346.0,309.0,264.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-19,rule,624.0,278.0,264.0,1.0,pt,#1B55DA,,
+S22-007-B,S22-007-B-20,label,624.0,282.0,264.0,26.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-007-B,S22-007-B-21,body,624.0,309.0,264.0,94.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-22,body,68.0,403.0,824.0,28.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-007-B,S22-007-B-23,body,68.0,432.0,824.0,28.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-A,S22-023-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-023-A,S22-023-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-023-A,S22-023-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-023-A,S22-023-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-023-A,S22-023-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-023-A,S22-023-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-023-A,S22-023-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-023-A,S22-023-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-023-A,S22-023-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-023-A,S22-023-A-10,asset,68.0,77.0,240.0,180.0,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,IMG-S22-023-01,4:3；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-023-A,S22-023-A-11,asset,68.0,264.0,240.0,135.0,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,VIDEO-S22-023-01,16:9；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-023-A,S22-023-A-12,body,328.0,77.0,564.0,107.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-023-A,S22-023-A-13,rule,328.0,194.0,262.0,1.0,pt,#1B55DA,,
+S22-023-A,S22-023-A-14,label,328.0,202.0,262.0,45.0,pt,Microsoft YaHei 28 pt #1B55DA,,
+S22-023-A,S22-023-A-15,label,328.0,251.0,262.0,26.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-A,S22-023-A-16,rule,610.0,194.0,262.0,1.0,pt,#1B55DA,,
+S22-023-A,S22-023-A-17,label,610.0,202.0,262.0,45.0,pt,Microsoft YaHei 28 pt #1B55DA,,
+S22-023-A,S22-023-A-18,label,610.0,251.0,262.0,26.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-A,S22-023-A-19,body,328.0,281.0,564.0,69.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-A,S22-023-A-20,label,328.0,351.0,564.0,24.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-023-A,S22-023-A-21,rule,68.0,400.0,259.0,1.0,pt,#1B55DA,,
+S22-023-A,S22-023-A-22,label,68.0,408.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-A,S22-023-A-23,body,68.0,430.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-A,S22-023-A-24,rule,346.0,400.0,259.0,1.0,pt,#1B55DA,,
+S22-023-A,S22-023-A-25,label,346.0,408.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-A,S22-023-A-26,body,346.0,430.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-A,S22-023-A-27,rule,624.0,400.0,259.0,1.0,pt,#1B55DA,,
+S22-023-A,S22-023-A-28,label,624.0,408.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-A,S22-023-A-29,body,624.0,430.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-B,S22-023-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-023-B,S22-023-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-023-B,S22-023-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-023-B,S22-023-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-023-B,S22-023-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-023-B,S22-023-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-023-B,S22-023-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-023-B,S22-023-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-023-B,S22-023-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-023-B,S22-023-B-10,body,68.0,77.0,393.0,142.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-023-B,S22-023-B-11,asset,487.0,80.0,231.0,173.25,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,IMG-S22-023-01,4:3；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-023-B,S22-023-B-12,asset,729.0,80.0,163.0,91.687,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,VIDEO-S22-023-01,16:9；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-023-B,S22-023-B-13,label,487.0,258.0,405.0,22.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-023-B,S22-023-B-14,label,68.0,230.0,163.0,42.0,pt,Microsoft YaHei 24 pt #1B55DA,,
+S22-023-B,S22-023-B-15,label,234.0,230.0,240.0,42.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-B,S22-023-B-16,label,68.0,281.0,163.0,42.0,pt,Microsoft YaHei 24 pt #1B55DA,,
+S22-023-B,S22-023-B-17,label,234.0,281.0,240.0,42.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-B,S22-023-B-18,body,487.0,290.0,405.0,82.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-B,S22-023-B-19,rule,68.0,388.0,259.0,1.0,pt,#1B55DA,,
+S22-023-B,S22-023-B-20,label,68.0,396.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-B,S22-023-B-21,body,68.0,418.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-B,S22-023-B-22,rule,346.0,388.0,259.0,1.0,pt,#1B55DA,,
+S22-023-B,S22-023-B-23,label,346.0,396.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-B,S22-023-B-24,body,346.0,418.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-023-B,S22-023-B-25,rule,624.0,388.0,259.0,1.0,pt,#1B55DA,,
+S22-023-B,S22-023-B-26,label,624.0,396.0,259.0,22.0,pt,Microsoft YaHei 18 pt #1B55DA,,
+S22-023-B,S22-023-B-27,body,624.0,418.0,259.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-A,S22-012-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-012-A,S22-012-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-012-A,S22-012-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-012-A,S22-012-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-012-A,S22-012-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-012-A,S22-012-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-012-A,S22-012-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-012-A,S22-012-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-012-A,S22-012-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-012-A,S22-012-A-10,body,68.0,77.0,824.0,63.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-012-A,S22-012-A-11,body,68.0,143.0,824.0,69.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-012-A,S22-012-A-12,plot-overlay,91.0,345.0,332.0,0.0,pt,1.4 pt #8097B4,,
+S22-012-A,S22-012-A-13,plot-overlay,91.0,230.0,0.0,115.0,pt,1.4 pt #8097B4,,
+S22-012-A,S22-012-A-14,label,424.0,325.0,14.0,18.0,pt,Microsoft YaHei 13 pt #1B55DA,,
+S22-012-A,S22-012-A-15,label,78.0,213.0,15.0,20.0,pt,Microsoft YaHei 13 pt #1B55DA,,
+S22-012-A,S22-012-A-16,plot-overlay,199.12,281.72,101.76,28.25,pt,1.4 pt #B36529,,
+S22-012-A,S22-012-A-17,plot-marker,196.62,307.47,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-18,plot-marker,225.24,291.65,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-19,plot-marker,247.5,287.13,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-20,plot-marker,241.14,295.04,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-21,plot-marker,282.48,272.44,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-22,plot-marker,257.04,274.7,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-23,plot-marker,298.38,279.22,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-24,plot-marker,228.42,280.35,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-25,plot-marker,269.76,288.26,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-26,plot-marker,288.84,291.65,5.0,5.0,pt,#1B55DA,,
+S22-012-A,S22-012-A-27,label,104.0,318.0,16.0,20.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-012-A,S22-012-A-28,label,78.0,363.0,405.0,20.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-012-A,S22-012-A-29,asset,580.0,215.0,222.0,166.5,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,AI-S22-012-01,4:3；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-012-A,S22-012-A-30,formula,68.0,390.0,422.0,36.0,pt,Microsoft YaHei 20 pt #0E2841,,
+S22-012-A,S22-012-A-31,body,494.0,382.0,398.0,30.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-A,S22-012-A-32,body,494.0,416.0,398.0,44.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-A,S22-012-A-33,label,68.0,427.0,422.0,23.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-012-B,S22-012-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-012-B,S22-012-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-012-B,S22-012-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-012-B,S22-012-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-012-B,S22-012-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-012-B,S22-012-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-012-B,S22-012-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-012-B,S22-012-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-012-B,S22-012-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-012-B,S22-012-B-10,body,68.0,77.0,369.0,110.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-B,S22-012-B-11,body,68.0,188.0,369.0,127.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-B,S22-012-B-12,formula,68.0,317.0,374.0,36.0,pt,Microsoft YaHei 20 pt #0E2841,,
+S22-012-B,S22-012-B-13,body,68.0,356.0,386.0,97.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-012-B,S22-012-B-14,asset,525.0,76.0,231.0,173.25,pt,Microsoft YaHei 14 pt #495D74 / #EEF3FA,AI-S22-012-01,4:3；完整显示；ASSETS_V2 / MEDIA_PROMPTS_V3
+S22-012-B,S22-012-B-15,plot-overlay,513.0,380.0,323.0,0.0,pt,1.4 pt #8097B4,,
+S22-012-B,S22-012-B-16,plot-overlay,513.0,277.0,0.0,103.0,pt,1.4 pt #8097B4,,
+S22-012-B,S22-012-B-17,label,837.0,360.0,14.0,18.0,pt,Microsoft YaHei 13 pt #1B55DA,,
+S22-012-B,S22-012-B-18,label,500.0,260.0,15.0,20.0,pt,Microsoft YaHei 13 pt #1B55DA,,
+S22-012-B,S22-012-B-19,plot-overlay,618.06,323.44,98.88,25.25,pt,1.4 pt #B36529,,
+S22-012-B,S22-012-B-20,plot-marker,615.56,346.19,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-21,plot-marker,643.37,332.05,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-22,plot-marker,665.0,328.01,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-23,plot-marker,658.82,335.08,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-24,plot-marker,698.99,314.88,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-25,plot-marker,674.27,316.9,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-26,plot-marker,714.44,320.94,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-27,plot-marker,646.46,321.95,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-28,plot-marker,686.63,329.02,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-29,plot-marker,705.17,332.05,5.0,5.0,pt,#1B55DA,,
+S22-012-B,S22-012-B-30,label,526.0,353.0,16.0,20.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-012-B,S22-012-B-31,label,500.0,398.0,396.0,20.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-012-B,S22-012-B-32,label,500.0,429.0,392.0,23.0,pt,Microsoft YaHei 13 pt #495D74,,
+S22-017-A,S22-017-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-017-A,S22-017-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-017-A,S22-017-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-017-A,S22-017-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-017-A,S22-017-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-017-A,S22-017-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-017-A,S22-017-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-017-A,S22-017-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-017-A,S22-017-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-017-A,S22-017-A-10,body,68.0,76.0,824.0,118.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-017-A,S22-017-A-11,label,105.0,208.0,341.0,35.0,pt,Microsoft YaHei 19 pt #1B55DA / #EEF3FA,,
+S22-017-A,S22-017-A-12,native-connector,446.0,225.0,154.0,0.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-13,label,498.0,195.0,40.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-14,label,609.0,208.0,210.0,35.0,pt,Microsoft YaHei 20 pt #1B55DA,,
+S22-017-A,S22-017-A-15,native-connector,168.0,243.0,0.0,33.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-16,label,181.0,246.0,39.0,24.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-17,label,105.0,276.0,341.0,35.0,pt,Microsoft YaHei 19 pt #1B55DA / #EEF3FA,,
+S22-017-A,S22-017-A-18,native-connector,446.0,293.0,154.0,0.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-19,label,498.0,263.0,40.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-20,label,609.0,276.0,210.0,35.0,pt,Microsoft YaHei 20 pt #1B55DA,,
+S22-017-A,S22-017-A-21,native-connector,168.0,311.0,0.0,33.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-22,label,181.0,314.0,39.0,24.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-23,label,105.0,344.0,341.0,35.0,pt,Microsoft YaHei 19 pt #1B55DA / #EEF3FA,,
+S22-017-A,S22-017-A-24,native-connector,446.0,361.0,154.0,0.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-25,label,498.0,331.0,40.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-26,label,609.0,344.0,210.0,35.0,pt,Microsoft YaHei 20 pt #1B55DA,,
+S22-017-A,S22-017-A-27,native-connector,168.0,379.0,0.0,52.0,pt,1.4 pt #8097B4,,
+S22-017-A,S22-017-A-28,label,181.0,382.0,37.0,21.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-A,S22-017-A-29,label,105.0,431.0,309.0,29.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-017-A,S22-017-A-30,body,609.0,431.0,281.0,29.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-017-B,S22-017-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-017-B,S22-017-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-017-B,S22-017-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-017-B,S22-017-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-017-B,S22-017-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-017-B,S22-017-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-017-B,S22-017-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-017-B,S22-017-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-017-B,S22-017-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-017-B,S22-017-B-10,body,68.0,77.0,328.0,321.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-017-B,S22-017-B-11,body,68.0,408.0,328.0,42.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-017-B,S22-017-B-12,label,415.0,94.0,110.0,39.0,pt,Microsoft YaHei 22 pt #1B55DA,,
+S22-017-B,S22-017-B-13,label,415.0,141.0,149.0,70.0,pt,Microsoft YaHei 18 pt #0E2841 / #EEF3FA,,
+S22-017-B,S22-017-B-14,native-connector,487.0,211.0,0.0,64.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-15,label,495.0,230.0,37.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-B,S22-017-B-16,label,415.0,279.0,149.0,39.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-017-B,S22-017-B-17,native-connector,564.0,174.0,11.0,0.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-18,label,550.0,112.0,24.0,20.0,pt,Microsoft YaHei 14 pt #1B55DA,,
+S22-017-B,S22-017-B-19,label,575.0,94.0,110.0,39.0,pt,Microsoft YaHei 22 pt #1B55DA,,
+S22-017-B,S22-017-B-20,label,575.0,141.0,149.0,70.0,pt,Microsoft YaHei 18 pt #0E2841 / #EEF3FA,,
+S22-017-B,S22-017-B-21,native-connector,647.0,211.0,0.0,64.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-22,label,655.0,230.0,37.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-B,S22-017-B-23,label,575.0,279.0,149.0,39.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-017-B,S22-017-B-24,native-connector,724.0,174.0,11.0,0.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-25,label,710.0,112.0,24.0,20.0,pt,Microsoft YaHei 14 pt #1B55DA,,
+S22-017-B,S22-017-B-26,label,735.0,94.0,110.0,39.0,pt,Microsoft YaHei 22 pt #1B55DA,,
+S22-017-B,S22-017-B-27,label,735.0,141.0,149.0,70.0,pt,Microsoft YaHei 18 pt #0E2841 / #EEF3FA,,
+S22-017-B,S22-017-B-28,native-connector,807.0,211.0,0.0,64.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-29,label,815.0,230.0,37.0,23.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-B,S22-017-B-30,label,735.0,279.0,149.0,39.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-017-B,S22-017-B-31,native-connector,872.0,211.0,0.0,134.0,pt,1.4 pt #8097B4,,
+S22-017-B,S22-017-B-32,label,836.0,328.0,28.0,24.0,pt,Microsoft YaHei 16 pt #1B55DA,,
+S22-017-B,S22-017-B-33,label,700.0,356.0,184.0,52.0,pt,Microsoft YaHei 19 pt #1B55DA,,
+S22-020-A,S22-020-A-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-020-A,S22-020-A-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-020-A,S22-020-A-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-020-A,S22-020-A-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-020-A,S22-020-A-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-020-A,S22-020-A-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-020-A,S22-020-A-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-020-A,S22-020-A-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-020-A,S22-020-A-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-020-A,S22-020-A-10,body,68.0,76.0,824.0,67.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-020-A,S22-020-A-11,table,68.0,145.0,824.0,261.0,pt,微软雅黑 18 pt / 1.5,,列宽 pt 58/456/58/197/55
+S22-020-A,S22-020-A-12,body,68.0,408.0,824.0,46.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-020-B,S22-020-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-020-B,S22-020-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-020-B,S22-020-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-020-B,S22-020-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-020-B,S22-020-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-020-B,S22-020-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-020-B,S22-020-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-020-B,S22-020-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-020-B,S22-020-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-020-B,S22-020-B-10,body,68.0,78.0,824.0,65.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-020-B,S22-020-B-11,label,68.0,151.0,824.0,35.0,pt,Microsoft YaHei 22 pt #1B55DA,,
+S22-020-B,S22-020-B-12,table,68.0,197.0,824.0,190.0,pt,微软雅黑 20 pt / 1.5,,列宽 pt 58/456/58/197/55
+S22-020-B,S22-020-B-13,body,68.0,400.0,824.0,54.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
+S22-024-B,S22-024-B-01,template-fixed,0.0,25.912,49.078,30.231,pt,模板第 3 页,,PA-任意多边形 8
+S22-024-B,S22-024-B-02,template-fixed,0.0,19.636,65.344,29.493,pt,模板第 3 页,,PA-任意多边形 12
+S22-024-B,S22-024-B-03,template-fixed,58.875,51.742,895.961,4.401,pt,模板第 3 页,,矩形 7
+S22-024-B,S22-024-B-04,template-fixed,0.0,452.0,985.6,88.0,pt,模板第 3 页,,图片 228
+S22-024-B,S22-024-B-05,template-section,5.467,27.416,39.027,27.223,pt,模板第 3 页,,灯片编号占位符 37
+S22-024-B,S22-024-B-06,title,65.344,15.235,735.0,41.991,pt,Microsoft YaHei 27 pt,,文本框 72
+S22-024-B,S22-024-B-07,template-fixed,827.339,2.961,115.14,47.698,pt,模板第 3 页,,图片 24
+S22-024-B,S22-024-B-08,template-fixed,742.481,513.342,212.354,26.658,pt,模板第 3 页,,文本框 29
+S22-024-B,S22-024-B-09,template-fixed,14.315,498.974,176.086,32.825,pt,模板第 3 页,,图片 10
+S22-024-B,S22-024-B-10,body,68.0,78.0,824.0,65.0,pt,Microsoft YaHei 19 pt #0E2841 just 1.5,,
+S22-024-B,S22-024-B-11,label,68.0,151.0,824.0,35.0,pt,Microsoft YaHei 22 pt #1B55DA,,
+S22-024-B,S22-024-B-12,table,68.0,197.0,824.0,190.0,pt,微软雅黑 20 pt / 1.5,,列宽 pt 58/456/58/197/55
+S22-024-B,S22-024-B-13,body,68.0,400.0,824.0,54.0,pt,Microsoft YaHei 18 pt #0E2841 just 1.5,,
