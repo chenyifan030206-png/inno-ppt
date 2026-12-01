@@ -1,0 +1,18 @@
+# Original teaching materials and locally licensed media — never commit by default
+/input/
+/assets_local/
+/output_local/
+*.pptx
+*.ppt
+*.pdf
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.zip
+~$*
+__pycache__/
+.venv/
+.env
+.DS_Store
