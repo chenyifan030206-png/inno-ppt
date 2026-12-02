@@ -1,20 +1,22 @@
 # 2.1.3 与 2.2.1 执行状态
 
-**MEDIA_PARTIAL**。延续 [Draft PR #3](https://github.com/chenyifan030206-png/inno-ppt/pull/3)。V2 审核基线为 625686c896bca8db0c326ddb4498d5fe0abe2faa。本轮依据为 ac91b3aacc7b7a747380e16d68799db714d95285 版 [MEDIA_EXECUTION_V3.md](MEDIA_EXECUTION_V3.md)。V2 框架、原 24 页课件和 Draft PR #2 保留。
+**REVIEW_B_REQUIRED**。本地校内课堂版已构建并完成技术验收，等待用户及 ChatGPT 审阅。继续沿用 [Draft PR #3](https://github.com/chenyifan030206-png/inno-ppt/pull/3)。本轮基线为 857149e9fb67ae1028b81efdf8b27b4a12716ef5，执行 [作者最终素材处置决定](https://github.com/chenyifan030206-png/inno-ppt/pull/3#issuecomment-7348221108)。
 
-- V3 仍为 21 页（9+12）及四个原案例。P02 补 3 个原生箭头，P05 微调未纳入样本的用词并补备注。
-- 用户批准整合已确认许可的素材。两处视频已配置官方链接。9 个已具备指定图件的框等待使用许可，2 个 HSE 初版图框等待原件或作者批准改用二版及复用许可，1 个 AI 示意图框等待原件。
-- 本地输出为 output_local/sections-2-1-3_2-2-1/media-v3/，保留独立的 production-v2/。本地素材位置为 assets_local/sections-2-1-3_2-2-1/。公开 PR 提交代码、文本清单和 [QA](qa_media_v3.md)。
-- 尚未进入 REVIEW_B_REQUIRED。继续时先读 [素材状态](asset_ready.csv)，补缺件和许可，再逐项试放并执行真实播放及版式验收。PR 保持 Draft。
+- 21 页、稳定 ID、四个案例、正文及数据保持冻结。HSE 采用 2014 年二版第 19 页 Case 5。11 张图件和 2 段内嵌 MP4 按用户确认的校内范围登记为 CLASSROOM_ONLY。P05 为 1 组原生可编辑示意图。
+- P04 点击封面，P16 在放映中按 Alt+P。两段本地放映均验证全屏及播放结束返回原页。P04 原片为静音，P16 实际检测到音频输出。原图及正文保留为静态讲解备份。
+- media-v4 输出路径、检查证据、清单、引用和版式记录见 [V4 QA](qa_media_v4.md)。production-v2、media-v3、Draft PR #2 保留。校内版二进制及全部素材均仅在本地。
 
-## 重建当前审阅版
+## 重建与验收
 
-在仓库根目录运行。依赖本地 Python、python-pptx、Pillow、imageio-ffmpeg、pywin32、Poppler 和 PowerPoint 16.0。production-v2 基线可按 [V2 QA](qa_production.md) 的输入和原构建脚本单独重建。V3 从已验证的本地 V2 PPTX 副本制作。
+在仓库根目录运行，使用已审本地 V3 输入和已准备的素材。所需环境为 Python、python-pptx、pypdf、Pillow、imageio-ffmpeg、Poppler、pywin32 和桌面 PowerPoint 16.0。实际播放脚本另需 pycaw 与可交互的 Windows 放映环境。
 
 ~~~powershell
 $env:PYTHONUTF8 = '1'
-python chapter02/sections-2-1-3_2-2-1/build/prepare_media_v3.py --resource '../resource'
-python chapter02/sections-2-1-3_2-2-1/build/build_media_v3.py --baseline output_local/sections-2-1-3_2-2-1/production-v2/sections-2-1-3_2-2-1.pptx --out output_local/sections-2-1-3_2-2-1/media-v3
+$assets = 'assets_local/sections-2-1-3_2-2-1'
+$output = 'output_local/sections-2-1-3_2-2-1'
+python chapter02/sections-2-1-3_2-2-1/build/build_media_v4.py --baseline "$output/media-v3/sections-2-1-3_2-2-1.pptx" --out "$output/media-v4" --permissions "$assets/classroom-use-v4.csv"
+$env:PYTHONPATH = (Resolve-Path "$assets/preflight/qa_runtime").Path
+python chapter02/sections-2-1-3_2-2-1/build/test_media_playback_v4.py --out "$output/media-v4"
 ~~~
 
-如需核验新的授权，准备本地 CSV，列为 asset_id,permission，并写明授权依据。HSE 版次更换须同时处理来源引用。内嵌视频还需在 PowerPoint 验收播放、全屏和离线行为。
+本地权限记录列为 asset_id,status,use_basis,rightsholder_license。CLASSROOM_ONLY 的使用依据为用户确认的校内课堂范围。READY 要求明示权利方许可；独立的公开发行字段维持未授权。
